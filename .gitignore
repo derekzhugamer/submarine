@@ -1,0 +1,8 @@
+# Device-specific ballast position and logs
+submarine_4.ini
+datalog_*.dat
+
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
